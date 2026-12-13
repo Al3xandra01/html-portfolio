@@ -649,6 +649,7 @@ const SITE_SETTINGS = {
 
 ===================================================== */
 
+
 const CATEGORY_INFO = {
 
     "milky-way": {
@@ -688,6 +689,7 @@ const CATEGORY_INFO = {
     }
 
 };
+
 
 
 
