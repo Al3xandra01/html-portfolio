@@ -590,7 +590,7 @@ const PHOTO_COLLECTIONS = {
 
 const FEATURED_PHOTOS = [
 
-    { category: "milky-way", id: "mw-001" },
+    { category: "originals/milky-way", id: "mw-001" },
     { category: "milky-way", id: "mw-011" },
     { category: "milky-way", id: "mw-018" },
     { category: "milky-way", id: "mw-019" },
