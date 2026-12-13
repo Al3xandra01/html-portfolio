@@ -25,16 +25,13 @@ const PHOTO_COLLECTIONS = {
 
        
     {
-            id: "mw-001",
-            title: "Milky",
-            description: "mw-001.jpg",
-            thumbnail: "mw-001.jpg",
-            original: "mw-001.jpg",
-            alt: "Milky Way night sky"
-
-            
-        
-       },
+    id: "mw-001",
+    title: "Milky Way",
+    description: "Milky Way above Fanaraki Beach.",
+    thumbnail: "mw-001.jpg",
+    original: "mw-001.jpg",
+    alt: "Milky Way night sky"
+},
 
        
 
