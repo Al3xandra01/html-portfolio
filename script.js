@@ -29,7 +29,7 @@ const PHOTO_COLLECTIONS = {
             title: "Milky",
             description: "mw-001.jpg",
             thumbnail: "mw-001.jpg",
-            original: "https://pub-d2ba5a1f6f2b464eaf00742e22f9d191.r2.dev/originals/milky-way/mw-001.jpg",
+            original: "mw-001.jpg",
             alt: "Milky Way night sky"
 
             
