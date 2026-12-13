@@ -709,21 +709,27 @@ function thumbnailPath(photo) {
 }
 
 
+
 function originalPath(photo) {
 
-    return photo.original.startsWith("assets/")
-        ? photo.original
-        : `${photo.originalFolder}${photo.original}`;
+    // If the original is already a complete URL, use it directly.
+    if (
+        photo.original.startsWith("https://") ||
+        photo.original.startsWith("http://")
+    ) {
+        return photo.original;
+    }
+
+    // If it is already a complete local path, use it directly.
+    if (photo.original.startsWith("assets/")) {
+        return photo.original;
+    }
+
+    // Otherwise, construct the path using the category folder.
+    return `${photo.originalFolder}${photo.original}`;
 
 }
 
-
-function findPhoto(category, id) {
-
-    return (PHOTO_COLLECTIONS[category] || [])
-        .find(photo => photo.id === id);
-
-}
 
 
 
