@@ -653,15 +653,42 @@ const CATEGORY_INFO = {
 
     "milky-way": {
 
-        title: " ",
+        title: "",
 
         thumbnailFolder:
             "assets/thumbnails/milky-way/",
 
         originalFolder:
-            "assets/originals/milky-way/"
+            "https://pub-d2ba5a1f6f2b464eaf00742e22f9d191.r2.dev/originals/milky-way/"
 
     },
+
+    "deep-space": {
+
+        title: "",
+
+        thumbnailFolder:
+            "assets/thumbnails/deep-space/",
+
+        originalFolder:
+            "https://pub-d2ba5a1f6f2b464eaf00742e22f9d191.r2.dev/originals/deep-space/"
+
+    },
+
+    "landscape": {
+
+        title: "",
+
+        thumbnailFolder:
+            "assets/thumbnails/landscape/",
+
+        originalFolder:
+            "https://pub-d2ba5a1f6f2b464eaf00742e22f9d191.r2.dev/originals/landscape/"
+
+    }
+
+};
+
 
 
     "deep-space": {
