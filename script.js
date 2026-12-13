@@ -1,4 +1,3 @@
-
 /* =====================================================
    ASTRAL PHOTOGRAPHY
    CENTRAL PHOTO MANAGEMENT
@@ -664,11 +663,9 @@ const CATEGORY_INFO = {
             "assets/thumbnails/milky-way/",
 
         originalFolder:
-            "https://pub-d2ba5a1f6f2b464eaf00742e22f9d191.r2.dev/originals/milky-way/"
+            "assets/originals/milky-way/"
 
     },
-
-    
 
 
     "deep-space": {
@@ -679,7 +676,7 @@ const CATEGORY_INFO = {
             "assets/thumbnails/deep-space/",
 
         originalFolder:
-            "assets/originals/landscape/"
+            "assets/originals/deep-space/"
 
     },
 
@@ -716,27 +713,13 @@ function thumbnailPath(photo) {
 }
 
 
-
 function originalPath(photo) {
 
-    // If the original is already a complete URL, use it directly.
-    if (
-        photo.original.startsWith("https://") ||
-        photo.original.startsWith("http://")
-    ) {
-        return photo.original;
-    }
-
-    // If it is already a complete local path, use it directly.
-    if (photo.original.startsWith("assets/")) {
-        return photo.original;
-    }
-
-    // Otherwise, construct the path using the category folder.
-    return `${photo.originalFolder}${photo.original}`;
+    return photo.original.startsWith("assets/")
+        ? photo.original
+        : `${photo.originalFolder}${photo.original}`;
 
 }
-
 
 
 function findPhoto(category, id) {
