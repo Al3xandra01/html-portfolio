@@ -590,26 +590,26 @@ const PHOTO_COLLECTIONS = {
 
 const FEATURED_PHOTOS = [
 
-    { category: "originals/milky-way", id: "mw-001" },
-    { category: "milky-way", id: "mw-011" },
-    { category: "milky-way", id: "mw-018" },
-    { category: "milky-way", id: "mw-019" },
-    {category: "milky-way", id: "mw-023" },
-    {category: "milky-way", id: "mw-026" },
-    {category: "milky-way", id: "mw-032" },
-    {category: "milky-way", id: "mw-042" },
-    {category: "milky-way", id: "mw-050" },
-    {category: "milky-way", id: "mw-053" },
-    {category: "milky-way", id: "mw-033" },
-    {category: "milky-way", id: "mw-022" },
+    {category: "milky-way", id: "mw-001"},
+    {category: "milky-way", id: "mw-011"},
+    {category: "milky-way", id: "mw-018"},
+    {category: "milky-way", id: "mw-019"},
+    {category: "milky-way", id: "mw-023"},
+    {category: "milky-way", id: "mw-026"},
+    {category: "milky-way", id: "mw-032"},
+    {category: "milky-way", id: "mw-042"},
+    {category: "milky-way", id: "mw-050"},
+    {category: "milky-way", id: "mw-053"},
+    {category: "milky-way", id: "mw-033"},
+    {category: "milky-way", id: "mw-022"},
 
-    { category: "deep-space", id: "mw-019" },
-    { category: "deep-space", id: "ds-002" },
-    { category: "deep-space", id: "ds-003" },
+    { category: "deep-space", id: "mw-019"},
+    { category: "deep-space", id: "ds-002"},
+    { category: "deep-space", id: "ds-003"},
 
-    { category: "landscape", id: "land-001" },
-    { category: "landscape", id: "land-002" },
-    { category: "landscape", id: "land-003" }
+    { category: "landscape", id: "land-001"},
+    { category: "landscape", id: "land-002"},
+    { category: "landscape", id: "land-003"}
 
 ];
 
