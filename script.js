@@ -722,15 +722,6 @@ function originalPath(photo) {
 }
 
 
-function findPhoto(category, id) {
-
-    return (PHOTO_COLLECTIONS[category] || [])
-        .find(photo => photo.id === id);
-
-}
-
-
-
 /* =====================================================
    6. CREATE PHOTO CARDS
 
